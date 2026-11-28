@@ -12,7 +12,7 @@ Open `index.html` in a browser, or serve this folder with a local preview tool s
 - A four-step explanation of how the assistant works.
 - A language moment for Bengali, Hindi and English. The buttons switch the preview's language.
 - A plain-language privacy section describing local processing and user control.
-- A contact link.
+- A download section with the message "Understand forms in your language. Fill them with confidence". The button currently points to `https://example.com/extension` — replace it with the real Chrome Web Store or package URL (see the `TODO` in `index.html`).
 
 The preview is illustrative. It does not capture audio, read a real form, or submit anything. The product itself is an early prototype; on-device speech and form filling are still in progress.
 

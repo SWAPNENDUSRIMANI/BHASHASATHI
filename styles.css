@@ -698,14 +698,14 @@ svg { display: block; }
 
 /* Contact and footer */
 
-.section-contact { background: var(--white); border-top: 1px solid var(--line); }
-.contact-grid {
+.section-download { background: var(--white); border-top: 1px solid var(--line); }
+.download-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
   gap: 64px;
   align-items: end;
 }
-.contact-grid p { max-width: 48ch; color: var(--body); margin: 0 0 28px; }
+.download-grid p { max-width: 48ch; color: var(--body); margin: 0 0 28px; }
 
 .footer {
   padding-block: 40px;
@@ -738,7 +738,7 @@ svg { display: block; }
   .hero { min-height: 0; padding-block: 64px 80px; }
   .hero-grid,
   .languages-grid,
-  .contact-grid { grid-template-columns: 1fr; gap: 48px; }
+  .download-grid { grid-template-columns: 1fr; gap: 48px; }
   .hero-copy h1 { max-width: 20ch; }
   .hero-demo { max-width: 660px; }
   .script-wall { align-items: flex-start; text-align: left; }
