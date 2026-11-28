@@ -3,62 +3,219 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Understand and complete online forms in Bengali, Hindi, or English with Bhasha_Sathi, a private, voice-first browser assistant." />
-    <meta name="theme-color" content="#f6f4ef" />
-    <title>Bhasha_Sathi — Every form. Your language. Your voice.</title>
+    <meta name="description" content="Bhasha Sathi is a voice-first browser assistant that helps people complete online forms in Bengali, Hindi, or English, with personal information kept on their device." />
+    <meta name="theme-color" content="#f7f7f3" />
+    <title>Bhasha Sathi — Every online form, in your language and your voice</title>
+    <script>document.documentElement.classList.add('m-enter');</script>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=Figtree:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
     <script src="script.js" defer></script>
   </head>
-  <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header">
-      <nav class="nav container" aria-label="Main navigation">
-        <a class="brand" href="#home" aria-label="Bhasha_Sathi home"><span class="brand-mark" aria-hidden="true">✳</span> Bhasha_Sathi</a>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span></button>
+  <body id="top">
+    <header class="site-header nav">
+      <a class="skip-link" href="#main">Skip to content</a>
+      <div class="nav-inner wrap" role="navigation" aria-label="Main navigation">
+        <a class="brand" href="#top" aria-label="Bhasha Sathi home">
+          <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true" focusable="false">
+            <path d="M3 9h12M3 15h8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+            <circle cx="22" cy="15" r="3.2" fill="currentColor" />
+          </svg>
+          <span translate="no">Bhasha Sathi</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+          <span></span><span></span>
+        </button>
         <div class="nav-links" id="nav-links">
-          <a href="#about">About</a><a href="#services">How it helps</a><a href="#work">Why Bhasha_Sathi</a>
-          <a class="button button-small" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+          <a href="#how">How it works</a>
+          <a href="#languages">Languages</a>
+          <a href="#privacy">Privacy</a>
+          <a class="nav-cta" href="#contact">Get in touch</a>
         </div>
-      </nav>
+      </div>
     </header>
 
     <main id="main">
-      <section class="hero container" id="home">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-dot"></span> A FRIENDLY GUIDE FOR ONLINE FORMS</p>
-          <h1>Every form.<br /><span class="highlight">Your language.</span><br />Your voice.</h1>
-          <p class="hero-intro">Understand official forms, answer in Bengali, Hindi, or English, and fill them with confidence—with a helpful guide right in your browser.</p>
-          <div class="hero-actions"><a class="button" href="#services">See how it helps <span aria-hidden="true">↘</span></a><a class="text-link" href="#about">Our idea <span aria-hidden="true">↓</span></a></div>
-          <div class="hero-note"><span class="avatar-stack" aria-hidden="true"><i>ব</i><i>हि</i><i>En</i></span><span>Made for real people.<br /><strong>Private by design.</strong></span></div>
-        </div>
-        <div class="hero-art" aria-label="Bhasha_Sathi helps users understand and complete forms in their language" role="img">
-          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
-          <div class="art-sun"></div><div class="art-card"><span>YOUR WORDS.<br />RIGHT WHERE<br />THEY BELONG.</span><span class="art-arrow">↗</span></div>
-          <span class="art-caption">BENGALI · HINDI<br />· ENGLISH</span>
+      <section class="hero" data-enter aria-labelledby="hero-title">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <h1 id="hero-title">Every online form, in your language and your voice</h1>
+            <p class="hero-lead">Bhasha Sathi sits beside the form you already have open. It explains each field in plain words, listens to your answer, and asks before it fills anything in.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#how">See how it works <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+              <a class="button button-quiet" href="#privacy">How privacy works</a>
+            </div>
+            <p class="hero-fact">Works on the website you have open. You decide what gets filled.</p>
+          </div>
+
+          <div class="hero-demo">
+            <div class="browser" id="demo">
+              <div class="browser-bar">
+                <span class="browser-title">Scholarship application</span>
+                <span class="browser-address">
+                  <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3.2" y="7" width="9.6" height="6.6" rx="1.4" fill="none" stroke="currentColor" stroke-width="1.3" /><path d="M5.4 7V4.9a2.6 2.6 0 0 1 5.2 0V7" fill="none" stroke="currentColor" stroke-width="1.3" /></svg>
+                  forms.example / scholarship
+                </span>
+              </div>
+
+              <div class="browser-body">
+                <p class="form-heading">Personal details</p>
+                <div class="form-field" id="demo-field">
+                  <span class="field-label-static">Father’s name</span>
+                  <p class="field-hint">As written on your school record</p>
+                  <div class="input-line">
+                    <span class="input-value" data-field-value></span>
+                    <span class="input-caret" aria-hidden="true"></span>
+                  </div>
+                </div>
+                <div class="form-field form-field-next" aria-hidden="true">
+                  <span class="field-label-static">Mobile number</span>
+                  <div class="input-line input-line-muted"></div>
+                </div>
+
+                <div class="launcher" aria-hidden="true">
+                  <svg viewBox="0 0 28 28"><path d="M3 9h12M3 15h8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" /><circle cx="22" cy="15" r="3.2" fill="currentColor" /></svg>
+                </div>
+
+                <section class="assistant" aria-label="Bhasha Sathi assistant preview">
+                  <div class="assistant-head">
+                    <span class="assistant-name" translate="no">Bhasha Sathi</span>
+                    <div class="language-switch" role="group" aria-label="Preview language">
+                      <button type="button" data-lang="bn" aria-pressed="true">বাংলা</button>
+                      <button type="button" data-lang="hi" aria-pressed="false">हिन्दी</button>
+                      <button type="button" data-lang="en" aria-pressed="false">English</button>
+                    </div>
+                  </div>
+
+                  <div class="thread">
+                    <p class="explain" data-explain lang="bn"></p>
+                    <div class="voice-row" data-voice>
+                      <span class="waveform" aria-hidden="true">
+                        <i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i>
+                      </span>
+                      <span class="transcript" data-transcript aria-hidden="true"></span>
+                    </div>
+                    <div class="confirm-row" data-confirm>
+                      <span class="confirm-answer" data-answer></span>
+                      <button class="confirm-button" type="button" data-fill>
+                        <span data-fill-label>Fill field</span>
+                        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10 4 4 8-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                      </button>
+                    </div>
+                  </div>
+                  <p class="sr-only" aria-live="polite" data-live></p>
+
+                  <div class="assistant-foot">
+                    <div class="step-dots" role="group" aria-label="Preview steps">
+                      <button type="button" data-step="0" aria-label="Step 1, explain the field" aria-pressed="true"></button>
+                      <button type="button" data-step="1" aria-label="Step 2, listen to the answer" aria-pressed="false"></button>
+                      <button type="button" data-step="2" aria-label="Step 3, confirm the answer" aria-pressed="false"></button>
+                      <button type="button" data-step="3" aria-label="Step 4, fill the field" aria-pressed="false"></button>
+                    </div>
+                    <span class="step-label" data-step-label>Reading the field</span>
+                    <button class="play-toggle" type="button" data-pause aria-label="Pause preview" aria-pressed="false">
+                      <svg class="icon-pause" viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4v12M13 4v12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg>
+                      <svg class="icon-play" viewBox="0 0 20 20" aria-hidden="true"><path d="M6 4.5v11l9-5.5z" fill="currentColor" /></svg>
+                    </button>
+                  </div>
+                </section>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
-      <section class="logo-strip" aria-label="Languages supported"><div class="container logo-inner"><span>YOUR FORM, YOUR LANGUAGE</span><b>বাংলা</b><b class="serif-logo">हिन्दी</b><b class="mono-logo">English</b></div></section>
-
-      <section class="section container" id="about">
-        <div class="section-label"><span>01 / THE IDEA</span><span>ACCESS SHOULD SPEAK YOUR LANGUAGE ↓</span></div>
-        <div class="about-grid"><h2>Online forms<br />should feel <span class="serif-accent">human.</span></h2><div class="about-copy"><p>Bhasha_Sathi is a browser assistant for people who find online forms difficult because of language barriers, limited digital literacy, or confusing official terms. Like a helpful guide beside you, it explains each field in simple words and helps you answer it.</p><a class="text-link" href="#services">See how it works <span aria-hidden="true">↘</span></a></div></div>
-        <div class="stats"><div><strong>বাংলা</strong><span>Ask and understand<br />in Bengali</span></div><div><strong>हिन्दी</strong><span>Get help in<br />Hindi</span></div><div><strong>English</strong><span>Switch to<br />English anytime</span></div><div class="stats-note">A little guidance<br />goes a long way. <span>✳</span></div></div>
+      <section class="section section-white" id="how" aria-labelledby="how-title">
+        <div class="wrap">
+          <h2 id="how-title">From question to filled field</h2>
+          <p class="section-lead">The assistant moves one field at a time, and waits for you at the important parts.</p>
+          <ol class="steps">
+            <li>
+              <span class="step-number" aria-hidden="true">1</span>
+              <h3>Finds the field</h3>
+              <p>It reads the label, the type of answer, and any instruction printed next to the field on the page.</p>
+            </li>
+            <li>
+              <span class="step-number" aria-hidden="true">2</span>
+              <h3>Explains it plainly</h3>
+              <p>Official words become a short question in Bengali, Hindi, or English. You can ask it to repeat.</p>
+            </li>
+            <li>
+              <span class="step-number" aria-hidden="true">3</span>
+              <h3>Hears your answer</h3>
+              <p>Speak naturally. The assistant shows what it heard so you can correct a name or a number.</p>
+            </li>
+            <li>
+              <span class="step-number" aria-hidden="true">4</span>
+              <h3>Fills it after you agree</h3>
+              <p>Only then does it place your answer in the field. It never presses submit for you.</p>
+            </li>
+          </ol>
+          <p class="error-example"><span class="error-mark" aria-hidden="true">?</span><span>When a website rejects an answer, Bhasha Sathi explains the message and helps you try again.</span></p>
+        </div>
       </section>
 
-      <section class="services-band" id="services"><div class="container"><div class="section-label"><span>02 / HOW IT HELPS</span><span>YOU STAY IN CONTROL</span></div><div class="services-heading"><h2>Understand it.<br />Say it. <span class="serif-accent">Submit it.</span></h2><p>Clear guidance at every step, in the language that works for you.</p></div><div class="service-list"><article><span>01</span><h3>Know what it asks</h3><p>Bhasha_Sathi spots form fields and explains official terms in simple language.</p><a href="#contact" aria-label="Learn about form explanations">↗</a></article><article><span>02</span><h3>Answer in your voice</h3><p>Speak your response in Bengali, Hindi, or English and review it first.</p><a href="#contact" aria-label="Learn about voice responses">↗</a></article><article><span>03</span><h3>Confirm before filling</h3><p>Check each answer, then choose to place it in the matching field.</p><a href="#contact" aria-label="Learn about confirmation">↗</a></article></div></div></section>
+      <section class="section section-paper" id="languages" aria-labelledby="languages-title">
+        <div class="wrap languages-grid">
+          <div>
+            <h2 id="languages-title">Three languages, one conversation</h2>
+            <p class="section-lead">Choose the language you think in. Labels written in English can still be explained in Bengali or Hindi, and you can switch at any point.</p>
+            <div class="language-actions">
+              <button type="button" class="language-card" data-jump-lang="bn"><span lang="bn">বাংলা</span><span>Bengali</span></button>
+              <button type="button" class="language-card" data-jump-lang="hi"><span lang="hi">हिन्दी</span><span>Hindi</span></button>
+              <button type="button" class="language-card" data-jump-lang="en"><span>English</span><span>As written</span></button>
+            </div>
+          </div>
+          <div class="script-wall" aria-hidden="true">
+            <span lang="bn">বাংলা</span>
+            <span lang="hi">हिन्दी</span>
+            <span>English</span>
+          </div>
+        </div>
+      </section>
 
-      <section class="section container work-section" id="work"><div class="section-label"><span>03 / BUILT AROUND PEOPLE</span><a href="#contact">BUILD WITH US ↗</a></div><div class="work-grid"><article class="project project-large"><div class="project-image project-green"><span class="project-tag">PRIVACY FIRST</span><span class="project-title">Your details<br />stay yours.</span><span class="project-stamp">on your<br />device</span></div><div class="project-meta"><h3>Private by design</h3><span>Personal data stays local</span></div></article><article class="project"><div class="project-image project-peach"><span class="project-tag">VOICE FIRST</span><span class="project-title project-serif">Just say<br />what you mean.</span><span class="plant">✳</span></div><div class="project-meta"><h3>Speak naturally</h3><span>Review every answer</span></div></article><article class="project"><div class="project-image project-blue"><span class="project-tag">PLAIN LANGUAGE</span><span class="project-title">No more<br />form-speak.</span><span class="move-mark">?</span></div><div class="project-meta"><h3>Clarity at every step</h3><span>Bengali · Hindi · English</span></div></article></div></section>
+      <section class="section section-dark" id="privacy" aria-labelledby="privacy-title">
+        <div class="wrap">
+          <h2 id="privacy-title">Your answers stay on your device</h2>
+          <p class="section-lead">The assistant is designed to do its speech and language work locally, so personal form details do not go to an outside AI service.</p>
+          <div class="privacy-flow" aria-hidden="true">
+            <span class="flow-node">Your voice</span>
+            <span class="flow-line"><i></i></span>
+            <span class="flow-node flow-device">On your device</span>
+            <span class="flow-line"><i></i></span>
+            <span class="flow-node">The form field</span>
+          </div>
+          <ul class="privacy-points">
+            <li>Microphone audio is captured only after you start it, and released when you stop.</li>
+            <li>No form contents, transcripts, or personal answers are sent for AI processing.</li>
+            <li>You review an answer before it reaches the field, and you make the final submission.</li>
+          </ul>
+        </div>
+      </section>
 
-      <section class="quote-section"><div class="container quote-inner"><span class="quote-mark">“</span><blockquote>Think of the helpful cyber café operator who guides you through a form—now right there in your browser.</blockquote><div class="quote-by"><span class="quote-avatar">✳</span><span><strong>The Bhasha_Sathi vision</strong><br />More access. More independence.</span></div></div></section>
-
-      <section class="contact-section" id="contact"><div class="container contact-inner"><p class="eyebrow">HELP MAKE ONLINE SERVICES EASIER FOR EVERYONE</p><h2>Let’s make forms<br /><span class="serif-accent">feel human.</span></h2><a class="button button-light" href="mailto:hello@example.com">Get in touch <span aria-hidden="true">↗</span></a><p class="contact-note">Have feedback, ideas, or want to collaborate?</p></div><div class="contact-spark" aria-hidden="true">✳</div></section>
+      <section class="section section-contact" id="contact" aria-labelledby="contact-title">
+        <div class="wrap contact-grid">
+          <h2 id="contact-title">Make the next form easier to finish</h2>
+          <div>
+            <p>Bhasha Sathi is an early prototype. If you work with people who struggle with online forms, your feedback shapes what gets built next.</p>
+            <a class="button button-primary" href="mailto:hello@example.com">Get in touch <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+          </div>
+        </div>
+      </section>
     </main>
 
-    <footer class="footer"><div class="container footer-top"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">✳</span> Bhasha_Sathi</a><p>Every form.<br />Your language. Your voice.</p><div class="footer-links"><a href="#about">About</a><a href="#services">How it helps</a><a href="#work">Our approach</a><a href="mailto:hello@example.com">Email</a></div><a class="back-top" href="#home">BACK TO TOP ↑</a></div><div class="container footer-bottom"><span>© <span id="year"></span> Bhasha_Sathi</span><span>PRIVATE BY DESIGN <span class="logo-dot">✳</span></span><a href="#home">BACK TO HOME ↑</a></div></footer>
+    <footer class="footer closing">
+      <div class="wrap footer-inner">
+        <a class="brand" href="#top" aria-label="Bhasha Sathi home">
+          <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><path d="M3 9h12M3 15h8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" /><circle cx="22" cy="15" r="3.2" fill="currentColor" /></svg>
+          <span translate="no">Bhasha Sathi</span>
+        </a>
+        <p>Early prototype. On-device speech and form filling are in progress.</p>
+        <div class="footer-links"><a href="#how">How it works</a><a href="#privacy">Privacy</a><a href="mailto:hello@example.com">Email</a></div>
+        <p class="footer-legal">© <span id="year"></span> Bhasha Sathi</p>
+      </div>
+    </footer>
   </body>
 </html>
